@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 <h1>Employee Performance Review Excel Template & Free Online KPI Tracker Web Tool (Automated Annual Work Planning Dashboard)</h1>
 <img width="1648" height="1228" alt="image" src="https://github.com/user-attachments/assets/e0661783-d671-4d78-a4fc-701ec18bc216" />
 
