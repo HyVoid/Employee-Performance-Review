@@ -11,7 +11,7 @@
 <p><strong>Flexible Dual-Platform Access (Free Web Tool + One-Time Payment Local Excel Workbook):</strong> Use the <strong>interactive browser web tool for free</strong> to run instant calculations online. When you want to save permanent historical records locally and reuse this fixed automated workflow across every future review cycle, get the offline <strong>Microsoft Excel (<code>.xlsx</code>) workbook for a small one-time payment</strong>—at a tiny fraction of what leading HR SaaS platforms charge in recurring monthly subscriptions, backed by a <strong>30-day, no-questions-asked money-back guarantee</strong>.</p>
 
 > 🌐 **100% Free Online Web Tool (Instant Browser Calculator)**  
-> [Use the Free Interactive Employee Performance Web Tool in Your Browser (HTML App — Zero Installation Required)](https://hyvoid.github.io/employee-performance-dashboard-excel/)
+> [Use the Free Interactive Employee Performance Web Tool in Your Browser (HTML App — Zero Installation Required)](https://hyvoid.github.io/Employee-Performance-Review/)
 >
 > 📥 **Offline Reusable Excel Workbook (One-Time Payment • 30-Day Money-Back Guarantee)**  
 > [Get the Automated Employee Performance Review & Work Planning Excel Template (.xlsx — Buy Once, Save Locally & Reuse Forever)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)
@@ -75,7 +75,7 @@ Click into the **Employee Summary**, **Executive Dashboard**, or **Executive Rep
 During peak busy seasons, update task completion dates or status dropdowns before **Quarterly Business Reviews (QBRs)** or year-end appraisals. Even complete beginners can immediately enjoy clear business analysis feedback, spot execution bottlenecks in 1 minute, and stay focused on core business priorities instead of wrestling with spreadsheets.
 
 > 🎯 **Lock In Your 1-Minute Automated Review Workflow Today:**  
-> 1. **Test the Workflow Online for Free:** [Launch the Free Employee Performance Web Tool in Your Browser](https://hyvoid.github.io/employee-performance-dashboard-excel/) to experience how the automated scoring and RAG alerts work on a single evaluation run.  
+> 1. **Test the Workflow Online for Free:** [Launch the Free Employee Performance Web Tool in Your Browser](https://hyvoid.github.io/Employee-Performance-Review/) to experience how the automated scoring and RAG alerts work on a single evaluation run.  
 > 2. **Buy Once & Reuse Locally Forever (30-Day Money-Back Guarantee):** Browser sessions reset when closed. **[Get the Full Offline Microsoft Excel Workbook (.xlsx) Here](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)** to save your company data locally, paste your own rosters for instant 1-click analysis, and solve recurring performance reviews forever—for a one-time payment that costs a fraction of monthly HR SaaS subscriptions, protected by a **30-day no-questions-asked refund policy**.
 
 ---
@@ -144,7 +144,7 @@ If this **Employee Performance & Annual Work Planning Toolkit** saves you hours 
 
 * 🛒 **Visit Our Official Main Store:** [Browse All Ready-to-Use Excel Business Analysis Templates & Management Dashboards at Theseus Workshop (theseusworkshop.com)](https://www.theseusworkshop.com)
 * 📊 **Get This Performance Excel Workbook (.xlsx):** [Download the Full Employee Performance Review & KPI Tracking Excel Template on Theseus Workshop (One-Time Payment • 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)
-* 🖥️ **Use the Free Online Web Tool:** [Launch the Free Interactive Employee Performance Browser Calculator](https://hyvoid.github.io/employee-performance-dashboard-excel/)
+* 🖥️ **Use the Free Online Web Tool:** [Launch the Free Interactive Employee Performance Browser Calculator](https://hyvoid.github.io/Employee-Performance-Review/)
 
 ---
 
