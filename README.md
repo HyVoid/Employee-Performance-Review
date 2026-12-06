@@ -29,14 +29,6 @@ This toolkit solves recurring evaluation headaches by locking complex HR analyti
 2. **One-Time Payment vs. Endless Monthly Subscriptions:** Instead of paying thousands of dollars every year for bloated HR software subscriptions, a single one-time purchase gives you a permanent, offline `.xlsx` calculation engine that you own and reuse across unlimited quarterly and annual review cycles.
 3. **Single Source of Truth (SSOT) Without Formula Maintenance:** Every chart, scorecard, and summary pulls from one structured data model. All dynamic array formulas and lookup rules update automatically upon data paste—leaving you free to focus on high-value management decisions during busy review seasons.
 
-## Spreadsheet Preview
-
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1CjnKJMFaWKtUM3eg3EM87JmZ_RQMOYcD/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
-
 ---
 
 ## When Do You Need This Plug-and-Play Employee Evaluation System? (Beginner & Busy Season Scenarios)
