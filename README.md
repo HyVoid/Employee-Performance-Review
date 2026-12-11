@@ -1,344 +1,299 @@
-<h1>Employee Performance Review Excel Template & Free Online KPI Tracker Web Tool (Automated Annual Work Planning Dashboard)</h1>
-<img width="1648" height="1228" alt="image" src="https://github.com/user-attachments/assets/e0661783-d671-4d78-a4fc-701ec18bc216" />
+# Employee Performance Review & Annual Work Planning Excel Template (KPI Tracker & Appraisal Dashboard)
 
+<img width="1648" height="1228" alt="Employee Performance Review and Annual Work Planning Excel Dashboard preview" src="https://github.com/user-attachments/assets/e0661783-d671-4d78-a4fc-701ec18bc216" />
 
 ![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Web Tool: 100% Free Browser App](https://img.shields.io/badge/Web%20Tool-Free%20Online%20App-2ea44f.svg)
-![Excel Version: One-Time Purchase + 30-Day Guarantee](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase%20%2830--Day%20Refund%29-orange.svg)
+![Format: Excel Workbook (.xlsx) + Browser Trial](https://img.shields.io/badge/Format-Excel%20Workbook%20%28.xlsx%29%20%2B%20Browser%20Trial-blue)
+![Use Case: Annual Work Planning, KPI Tracking & Weighted Appraisals](https://img.shields.io/badge/Use%20Case-KPI%20Tracking%20%26%20Weighted%20Appraisals-orange)
 
-<p><strong>Employee Performance Review Excel Template & Automated KPI Tracker Dashboard</strong> turns complex talent evaluation workflows into a simple, fixed, copy-and-paste system for first-time managers, HR generalists, department heads, and small business owners. It connects <strong>annual OKR and KPI goal setting</strong>, <strong>project execution monitoring</strong>, <strong>automated RAG (Red-Amber-Green) overdue risk alerts</strong>, and <strong>weighted 360-degree employee scoring</strong> inside one standardized workflow. Copy and paste your raw staff roster and task list to generate visual <strong>HR dashboards</strong> and <strong>printable employee scorecards</strong> in 60 seconds without writing a single <code>VLOOKUP</code>, building pivot tables, or even double-clicking cell corners to drag formulas down.</p>
+An **Employee Performance Review and Annual Work Planning Excel Template (`.xlsx`)** built for team leads, HR generalists, department heads, operations managers, and small business owners. It connects **annual work planning**, **ongoing task execution tracking**, **automated RAG (Red-Amber-Green) deadline risk alerts**, **two-layer weighted KPI scoring**, and **structured HR reporting** inside a single local workbook—with a pre-flattened export table ready for Power BI or other BI tools.
 
-<p><strong>Flexible Dual-Platform Access (Free Web Tool + One-Time Payment Local Excel Workbook):</strong> Use the <strong>interactive browser web tool for free</strong> to run instant calculations online. When you want to save permanent historical records locally and reuse this fixed automated workflow across every future review cycle, get the offline <strong>Microsoft Excel (<code>.xlsx</code>) workbook for a small one-time payment</strong>—at a tiny fraction of what leading HR SaaS platforms charge in recurring monthly subscriptions, backed by a <strong>30-day, no-questions-asked money-back guarantee</strong>.</p>
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/Employee-Performance-Review/) — Explore a representative task-tracking, RAG alert, and weighted scoring workflow in your browser to see how the evaluation logic operates. This browser trial demonstrates the problem-solving process; it does not include the full 10-worksheet Excel architecture, local multi-cycle record keeping, printable executive reports, or Power BI export layer.
 
-> 🌐 **100% Free Online Web Tool (Instant Browser Calculator)**  
-> [Use the Free Interactive Employee Performance Web Tool in Your Browser (HTML App — Zero Installation Required)](https://hyvoid.github.io/Employee-Performance-Review/)
->
-> 📥 **Offline Reusable Excel Workbook (One-Time Payment • 30-Day Money-Back Guarantee)**  
-> [Get the Automated Employee Performance Review & Work Planning Excel Template (.xlsx — Buy Once, Save Locally & Reuse Forever)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)
->  100% Local Data Privacy: Keep sensitive employee appraisal records on your own local drive without uploading staff data to third-party cloud servers
+**Use the Excel workbench:** [Get the Employee Performance Review & Annual Work Planning Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard) — Run the full offline evaluation model on your own staff roster and annual work plans, keep sensitive personnel records on your local drive, and reuse the workbook across quarterly and annual review cycles.
 
 ---
 
-## Why Choose This Fixed Excel Performance Workflow Over Fragile Sheets or Expensive HR SaaS?
+## Browser Demo vs. Excel Workbook at a Glance
 
-Standard **employee performance review templates** and static **Word appraisal forms** record subjective scores after deadlines have already passed. Meanwhile, industry-leading **enterprise HRIS and performance management software** charge steep monthly per-employee subscription fees and require weeks of onboarding just to track basic KPIs.
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience designed to help you test the core scoring and schedule-alert logic in a browser before adopting the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete, local operational tool built across ten structured worksheets—separating configuration, master data entry, dynamic calculations, management dashboards, printable scorecards, and BI integration.
 
-This toolkit solves recurring evaluation headaches by locking complex HR analytics into a **standardized, plug-and-play Excel workflow**:
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring the weighted scoring and RAG alert workflow with sample inputs | Running ongoing annual work planning, QBR tracking, and formal staff appraisals locally |
+| **Access & Format** | Free browser walkthrough (no installation or account required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)) |
+| **Privacy & Local Data Control** | Runs in a web browser; use synthetic test records only | Runs offline on your local drive; employee rosters and appraisal scores stay in your own files |
+| **Save & Reuse Across Review Cycles** | Session-based trial only; not built for permanent HR archiving | Save local historical archives and reuse across unlimited quarterly and annual cycles |
+| **Configurable Scoring Rubric & RAG Rules** | Representative preset view | Dedicated `Lookup_Settings` sheet for dimension weights, scoring scales, and RAG day thresholds |
+| **Relational Roster & Task Management** | Limited sample entry | Structured `Employee_Master`, `Task_Master`, and `Evaluation` input tables with ID validation |
+| **Automated RAG Overdue Risk Alerts** | Representative status demonstration | Live `TODAY()` schedule-variance engine calculating delay days and Amber/Red flags in `Calculation_Engine` |
+| **Two-Layer Weighted KPI Scoring** | Simplified calculation preview | Full weighting across both evaluation dimensions (e.g., Quality, Timeliness) and individual task importance |
+| **Dashboards & Printable Scorecards** | Basic summary view | Dedicated `Employee_Summary`, `Executive_Dashboard`, and print-ready `Executive_Report` worksheets |
+| **BI Integration Export** | — | Dedicated `PowerBI_Data` flattened fact table ready for Power BI or Tableau |
 
-1. **Complex Business Logic Locked into a Fixed Workflow:** The system links five operational steps into one fixed routine: **annual work planning, real-time task tracking, deadline risk detection, weighted KPI grading, and executive HR reporting**.
-2. **One-Time Payment vs. Endless Monthly Subscriptions:** Instead of paying thousands of dollars every year for bloated HR software subscriptions, a single one-time purchase gives you a permanent, offline `.xlsx` calculation engine that you own and reuse across unlimited quarterly and annual review cycles.
-3. **Single Source of Truth (SSOT) Without Formula Maintenance:** Every chart, scorecard, and summary pulls from one structured data model. All dynamic array formulas and lookup rules update automatically upon data paste—leaving you free to focus on high-value management decisions during busy review seasons.
-
----
-
-## When Do You Need This Plug-and-Play Employee Evaluation System? (Beginner & Busy Season Scenarios)
-
-If you are searching for a **simple way to track employee KPIs in Excel** or need an **instant staff evaluation calculator** before an upcoming review deadline, this toolkit is built for immediate deployment in these common scenarios:
-
-* **"I need to finish quarterly or annual performance reviews this week without buying expensive HR software."** Paste your existing employee list and task records straight into the fixed workflow. The built-in scoring engine calculates weighted grades and ranks performance tiers in under 1 minute.
-* **"I was just promoted to team lead and have no standardized grading rubric."** Use the pre-configured evaluation dimensions (Quality, Timeliness, Accuracy, Documentation) to grade team members objectively and defend your scoring decisions to upper management with hard data.
-* **"My team tracks daily tasks in one sheet and annual goals in another, and nothing matches."** Consolidate project execution trackers and annual OKR/KPI sheets into one **automated Excel dashboard** where daily task progress directly drives final appraisal scores.
-* **"Leadership asked for a department performance report and Power BI dataset by tomorrow morning."** Export executive-ready PDF scorecards and pre-flattened **Power BI / Tableau data tables** immediately without manual data cleaning or pivot table formatting.
+*Note: Current pricing, delivery details, and commercial terms for the Excel workbook are listed on the [official product page](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard).*
 
 ---
 
-## What This KPI Tracker & Staff Appraisal System Tracks (Pain Point to Solution Mapping)
+## What It Helps You Track
 
-This **automated performance management system** replaces manual HR tracking chores with pre-configured operational metrics:
+Static year-end appraisal forms record subjective ratings after deadlines have already passed, while disconnected project sheets leave managers reconciling conflicting numbers before every review cycle. This workbook maps recurring performance-management bottlenecks to one connected Excel data model:
 
-| Daily Management Pain Point (Search Intent) | Core Metrics & High-Frequency KPIs Tracked | Standardized Excel & Web Tool Solution (1-Click Output) |
+| User Question / Management Pain Point | What the Workbook Handles | Result or Decision Supported |
 | :--- | :--- | :--- |
-| **Static Year-End Appraisal Forms**<br>*(Searching for: fillable employee evaluation form)* | Annual work objectives, milestone target dates, real-time task completion status (`% Complete`). | Links annual goal setting directly to daily execution progress so year-end reviews reflect 12 months of verified facts. |
-| **Hidden Project Delivery Delays**<br>*(Searching for: project deadline tracker Excel with alerts)* | Planned vs. actual completion dates, dynamic overdue days count, configurable **RAG warning thresholds**. | Flags at-risk and overdue deliverables in Amber or Red *before* missed deadlines derail department quarterly goals. |
-| **Fragmented Department KPIs**<br>*(Searching for: team productivity dashboard template)* | Organization-wide completion rates, department KPI averages, active workload distribution per employee. | Aggregates individual task tables into a unified **Executive HR Dashboard** for instant cross-team comparison. |
-| **Biased or Inconsistent Manager Grading**<br>*(Searching for: weighted employee scoring rubric calculator)* | Multi-dimensional rubric scores (Quality, Speed, Accuracy) multiplied by strategic task weight percentages. | Calculates objective, mathematically weighted performance grades from actual deliverables instead of gut feeling. |
-| **Last-Minute Manual HR Reporting**<br>*(Searching for: automated employee scorecard generator)* | Individual appraisal summaries, top/bottom performer rankings, flat-file BI reporting tables. | Generates print-ready **individual employee scorecards** and clean **Power BI export layers** with zero manual reformatting. |
+| **How do I connect annual goals to actual year-round execution?** | Links annual objectives, planned due dates, actual finish dates, and `% Complete` inside `Task_Master` directly to final evaluations. | Grounds quarterly and annual performance reviews in 12 months of tracked delivery records rather than year-end memory. |
+| **How do I spot delayed deliverables before they derail team targets?** | Compares planned vs. actual completion dates against `TODAY()` and configurable **RAG (Red-Amber-Green)** warning thresholds in `Lookup_Settings`. | Flags approaching deadlines (Amber) and overdue tasks (Red) early so managers can reallocate workload before deadlines fail. |
+| **How do I grade employees fairly across tasks of different importance?** | Applies a two-layer **weighted evaluation matrix** combining rubric dimension weights (Quality, Timeliness, Accuracy, Completion, Documentation) with per-task strategic weights. | Produces objective, mathematically weighted scores reflecting true business impact instead of unweighted task counts. |
+| **How do I compare department execution without merging separate sheets?** | Aggregates individual task tables and employee scores centrally through `Calculation_Engine` into `Employee_Summary` and `Executive_Dashboard`. | Gives department heads and HR an organization-wide view of completion rates, active workload, and team performance averages. |
+| **How do I prepare individual scorecards and BI datasets quickly?** | Feeds print-formatted summaries (`Executive_Report`) and a pre-flattened fact table (`PowerBI_Data`) directly from the core tables. | Supports structured 1-on-1 appraisal meetings and downstream Power BI / Tableau reporting without manual reformatting. |
 
 ---
 
-## 1-Minute Quick Start Tutorial: How to Run Automated Employee Performance Reviews (Zero-Formula Copy & Paste Workflow)
+## Quick Start Workflow
 
-Underlying business analysis principles—such as multi-dimensional KPI weighting, dynamic RAG schedule drift modeling, and relational data aggregation—are complex to build from scratch. **We engineered all the complex math, auto-matching lookup rules, and auto-updating dynamic formulas into a fixed Excel workflow for you.**
+The Excel workbook separates configuration, data entry, calculation logic, and reporting so you can set up a review cycle and maintain it cleanly in four steps:
 
-You do not need to write formulas, build pivot tables, or even double-click a cell corner to drag formulas down. Follow four simple steps to become a data-driven business analyst and pinpoint your key management decisions in **1 minute**:
+### Step 1: Configure Evaluation Rules & RAG Thresholds (`Lookup_Settings`)
+Set your organization's scoring scale, evaluation dimension weights (confirming they total $100\%$), RAG warning day thresholds (e.g., 7 days before due date), and review period parameters. All downstream formulas read directly from this central configuration sheet.
 
-### Step 1: Set your evaluation rules in `Lookup_Settings` (30 Seconds)
-Open the **Lookup_Settings** tab. Select or adjust your scoring scale, evaluation criteria weights (e.g., Quality, Timeliness, Accuracy), RAG overdue day thresholds, and review period dates. The calculation engine immediately calibrates the entire system to your rules.
+### Step 2: Enter Staff Roster, Annual Work Plan & Scores (`Employee_Master`, `Task_Master`, `Evaluation`)
+Enter or paste your employee directory (with unique Employee IDs and Manager IDs) into `Employee_Master`, log annual objectives with planned due dates and task weights in `Task_Master`, and record dimension scores in `Evaluation`. Lookup formulas automatically enrich task rows with department and manager attributes.
 
-### Step 2: Copy and paste your raw data into `Employee_Master` & `Task_Master` (30 Seconds)
-Copy your staff roster from any existing CSV, HR export, or old spreadsheet and paste it directly into **Employee_Master**. Paste your annual work plan or project task list into **Task_Master**, and enter raw scores in **Evaluation**. **You do not even need to double-click to copy formulas down—the pre-built engine automatically matches every record and updates calculations on the fly.**
+### Step 3: Review Live Risk Alerts, Weighted Scores & Dashboards (`Employee_Summary`, `Executive_Dashboard`, `Executive_Report`)
+Open the reporting sheets to review individual weighted grades, task lifecycle statuses, overdue day counts, department comparisons, and print-ready employee appraisal summaries calculated automatically by `Calculation_Engine`.
 
-### Step 3: View 1-click analytical feedback in `Executive Dashboard` & `Employee Summary` (Instant)
-Click into the **Employee Summary**, **Executive Dashboard**, or **Executive Report** tabs. Every KPI chart, overdue risk alert, department comparison, and weighted appraisal score is already calculated and visually formatted.
+### Step 4: Run Recurring Check-Ins & Export for BI (`PowerBI_Data`)
+Update task progress and actual completion dates ahead of monthly check-ins or Quarterly Business Reviews (QBRs) to spot schedule drift early. When broader reporting is needed, connect your BI tool directly to the flattened `PowerBI_Data` worksheet.
 
-### Step 4: Find decision priorities in 1 minute and reuse locally every cycle
-During peak busy seasons, update task completion dates or status dropdowns before **Quarterly Business Reviews (QBRs)** or year-end appraisals. Even complete beginners can immediately enjoy clear business analysis feedback, spot execution bottlenecks in 1 minute, and stay focused on core business priorities instead of wrestling with spreadsheets.
-
-> 🎯 **Lock In Your 1-Minute Automated Review Workflow Today:**  
-> 1. **Test the Workflow Online for Free:** [Launch the Free Employee Performance Web Tool in Your Browser](https://hyvoid.github.io/Employee-Performance-Review/) to experience how the automated scoring and RAG alerts work on a single evaluation run.  
-> 2. **Buy Once & Reuse Locally Forever (30-Day Money-Back Guarantee):** Browser sessions reset when closed. **[Get the Full Offline Microsoft Excel Workbook (.xlsx) Here](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)** to save your company data locally, paste your own rosters for instant 1-click analysis, and solve recurring performance reviews forever—for a one-time payment that costs a fraction of monthly HR SaaS subscriptions, protected by a **30-day no-questions-asked refund policy**.
+> **Browser Demo vs. Full Excel Scope:** You can test a simplified version of Steps 1–3 with sample inputs in the [Interactive Browser Trial Experience](https://hyvoid.github.io/Employee-Performance-Review/). Full relational roster/task management, local multi-cycle archiving, printable `Executive_Report` scorecards, and `PowerBI_Data` exports require the [Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard).
 
 ---
 
-## Comparison: Manual Spreadsheets vs. Expensive HR SaaS vs. This Fixed Excel Workflow
+## The Business Logic & Methodology
 
-Most teams are trapped between fragile homemade spreadsheets that break every December and overpriced enterprise software with recurring monthly fees. Here is how this standardized Excel toolkit bridges the gap:
+### The Industry Logic Behind Continuous Performance Management (and 4 Costly Blind Spots)
 
-| HR & Operations Management Bottleneck | Manual Excel Sheets & Static Word Forms | Leading Enterprise HRIS & SaaS Subscriptions | This Automated Excel Performance Toolkit (.xlsx) |
-| :--- | :--- | :--- | :--- |
-| **Pricing & Ownership Model**<br>*(Software Cost Control)* | Free, but wastes 5–10 hours of manager labor every cycle fixing broken cells. | Expensive recurring monthly/annual per-seat subscriptions ($1,500–$5,000+/year). | **Low one-time payment**; save locally on your computer and reuse forever with **30-day money-back guarantee**. |
-| **Workflow Complexity & Setup**<br>*(Ease of Use for Beginners)* | Blank canvas requiring manual `VLOOKUP` writing and complex table linking. | Weeks of IT implementation, employee onboarding, and admin training. | **Fixed copy-and-paste workflow**; auto-matching formulas require zero dragging or setup. |
-| **Goal-to-Review Alignment**<br>*(OKR & KPI Tracking)* | Annual goals are written in Q1 and forgotten until year-end (*recency bias*). | Often separates daily project management from HR appraisal modules. | Annual work planning, weekly task tracking, and final KPI scores stay dynamically linked Q1–Q4. |
-| **Overdue Risk Detection**<br>*(Project Delivery Tracking)* | Bottlenecks remain invisible until after a project deadline has already failed. | Requires manual status updates across multiple menus to see schedule drift. | Automated `TODAY()` **RAG status formulas** calculate delay days and flag at-risk tasks instantly. |
-| **Scoring Fairness**<br>*(360 & Manager Evaluations)* | Subjective 1-to-5 ratings without weighting task difficulty or business value. | Rigid rubric templates that are difficult to customize for specific task weights. | Customizable **weighted evaluation matrix** normalizes grades across Quality, Speed, and Accuracy. |
-| **Executive & BI Reporting**<br>*(HR Analytics & Power BI)* | Days spent manually copying, cleaning, and merging sheets into summary slides. | Locked behind higher-tier enterprise pricing plans or proprietary APIs. | Auto-generates **Executive Dashboards**, **printable PDF scorecards**, and a **Power BI export tab**. |
+> **Core Principle:** Reliable performance reviews cannot be reconstructed from memory at year-end. Objective evaluation requires linking *what was planned*, *how reliably it was delivered*, and *how much each deliverable mattered* in one continuous record.
 
----
+Standard appraisal spreadsheets frequently break down because of four recurring management blind spots:
 
-## Who Is This Employee Performance System For? (Job Roles + Use Case Match)
+#### 1. The "December Memory Trap" (Recency Bias vs. Continuous Records)
+- **What happens in practice:** Managers write annual goals in Q1, file the document away, and then grade employee performance in December based on whatever happened over the last few weeks.
+- **Why the common approach fails:** Unstructured year-end reviews are heavily skewed by recency bias—recent wins or recent mistakes overshadow earlier high-impact work.
+- **The consequence:** Strong contributors from earlier quarters feel overlooked, while recurring mid-year execution issues go unaddressed until the review year is already over.
+- **How this workbook addresses it:** The workbook follows a continuous **Plan -> Execute -> Monitor -> Evaluate** data flow, keeping every task's dates, progress, and evaluation scores connected from Q1 through Q4.
 
-This **standardized performance management workflow** is built for professionals who want enterprise-grade **HR analytics and project tracking** immediately, without the recurring subscription costs or steep learning curve of heavy HRIS software:
+#### 2. High Quality Scores Masking Chronic Schedule Drift
+- **What happens in practice:** An employee delivers a polished final document several weeks after the planned deadline and still receives a high overall rating because the evaluation form focuses primarily on output quality.
+- **Why the common approach fails:** Grading deliverable quality in isolation ignores schedule discipline and downstream delays caused to other teams.
+- **The consequence:** Management sees high average scores on paper while project timelines repeatedly slip in practice.
+- **How this workbook addresses it:** `Calculation_Engine` evaluates execution reliability separately using `TODAY()`, planned vs. actual completion dates, calculated delay days, and configurable RAG flags, while factoring Timeliness directly into the weighted score.
 
-* **First-Time Managers & Team Leads** searching for a **ready-to-use employee evaluation Excel template** to grade team deliverables fairly, run structured 1-on-1 review meetings, and eliminate subjective grading disputes in 1 minute.
-* **HR Managers, People Ops & HR Generalists** needing a **standardized staff appraisal spreadsheet and HR dashboard** to unify annual performance reviews and QBR reporting across multiple departments on a local drive.
-* **Small Business Owners (SMBs) & Startup Founders** looking for a **one-time purchase employee KPI tracker in Microsoft Excel** to establish transparent accountability and bonus rules without paying monthly SaaS per-seat fees.
-* **Operations Managers & Department Heads** requiring an **operational work planning and task execution tracker** to monitor team completion rates, deadline adherence, and cross-functional workload balance.
-* **Project Managers (PMO) & Delivery Leads** seeking an **Excel project tracker with automated RAG status alerts** to catch schedule drift early and prevent portfolio bottlenecks.
-* **Business Analysts & RevOps Specialists** building **automated HR reporting workflows and Power BI data pipelines** using a structured spreadsheet data model that requires zero manual data scrubbing.
-* **Agency Directors & Professional Services Leads** needing a **deliverable quality scorecard and staff utilization review sheet** to evaluate client project execution accuracy and on-time delivery performance.
+#### 3. Treating Minor Administrative Tasks Equal to Strategic Objectives
+- **What happens in practice:** A simple average across all completed tasks scores an employee who finishes ten routine checklist items at $100\%$ higher than a specialist delivering a complex, business-critical project at $85\%$.
+- **Why the common approach fails:** Unweighted averages measure task volume rather than business contribution.
+- **The consequence:** Staff are inadvertently incentivized to prioritize easy, low-impact tasks over harder strategic goals.
+- **How this workbook addresses it:** The model applies a **two-layer weighting structure**—dimension weights configured in `Lookup_Settings` plus individual task weights (validated to total $100\%$ per employee) in `Task_Master`.
 
----
-
-## The Business Logic & Methodology: Uncovering Hidden Management Blind Spots (Plain-English Guide for Beginners)
-
-You do not need an MBA or data science background to run professional talent analytics. Behind its simple copy-and-paste interface, this toolkit embeds four proven management frameworks into a fixed workflow to protect you from **four costly business decision blind spots**:
-
-### 1. Blind Spot #1: The "December Memory Trap" (Lagging vs. Leading Indicators)
-* **The Objective Fact:** Behavioral research in workplace management consistently shows that when managers rely on year-end memory to grade employees, up to **60%–70% of evaluation weight is distorted by "Recency Bias"**—what happened in the last 4 weeks overrides the previous 11 months. High performers who delivered critical projects in Q1 get under-rewarded, increasing regrettable turnover.
-* **How the Built-In Logic Solves It:** The workbook replaces retrospective memory with a **Continuous Lifecycle Model (Plan ➔ Execute ➔ Monitor ➔ Evaluate)**. Every task logged during the year carries its actual completion date and score straight into the final evaluation tab automatically. You evaluate 12 months of verified facts in 60 seconds.
-
-### 2. Blind Spot #2: High Quality Scores Masking Chronic Schedule Delays (Predictive RAG Risk Logic)
-* **The Objective Fact:** In traditional appraisal forms, an employee who delivers a polished report **3 weeks past the deadline** often receives a high "Quality" score, even though their delay stalled three downstream coworkers and delayed a client launch. Grading output quality without tracking schedule drift hides operational bottlenecks until revenue is impacted.
-* **How the Built-In Logic Solves It:** The calculation engine runs automated **Red-Amber-Green (RAG) schedule variance rules** against the live calendar date (`TODAY()`). The moment a task approaches or crosses its target threshold, the dashboard triggers an Amber (Warning) or Red (Overdue) flag and factors timeliness directly into the employee's composite score.
-
-### 3. Blind Spot #3: Treating Trivial Chores Equal to Strategic Revenue Goals (Weighted Evaluation Matrix)
-* **The Objective Fact:** When a spreadsheet calculates a simple average of all tasks, an employee who completes **10 minor administrative tasks (100% completion)** scores higher than a senior specialist tackling **1 complex, high-margin strategic initiative (85% completion)**. Simple averages incentivize employees to avoid hard, high-value work.
-* **How the Built-In Logic Solves It:** The template enforces a **Two-Layer Weighted Scoring Matrix**. You assign strategic weights to both evaluation dimensions (e.g., 40% Quality, 30% Timeliness, 30% Accuracy) and individual task importance. The Excel engine multiplies and normalizes these weights automatically so final grades reflect true business contribution.
-
-### 4. Blind Spot #4: The Hidden Cost of "Spreadsheet Silos" & SaaS Bloat (Single Source of Truth Architecture)
-* **The Objective Fact:** In most growing teams, project managers track deadlines in one sheet, department heads track QBR metrics in another, and HR collects appraisal forms in a third. Reconciling conflicting numbers across disconnected files wastes **4 to 8 hours per manager every review cycle**, while buying enterprise SaaS to fix it drains thousands in annual recurring budget.
-* **How the Built-In Logic Solves It:** The workbook separates **Data Input Tabs** (`Employee_Master`, `Task_Master`, `Evaluation`) from **Automated Reporting Views** (`Employee Summary`, `Executive Dashboard`, `Power BI Export`). You paste data once into a fixed local file, and every operational chart, individual scorecard, and executive summary updates simultaneously with 100% mathematical consistency.
+#### 4. Disconnected "Spreadsheet Silos"
+- **What happens in practice:** Team leads track daily tasks in one spreadsheet, department managers maintain QBR summaries in a second file, and HR collects individual Word or Excel appraisal forms separately.
+- **Why the common approach fails:** Copying numbers manually across independent files causes version drift, broken links, and conflicting department totals.
+- **The consequence:** Managers spend review seasons reconciling mismatched spreadsheets instead of coaching employees, and leadership loses trust in summary reports.
+- **How this workbook addresses it:** Every chart, printable summary, and BI export pulls from a **Single Source of Truth (SSOT)**: employee records exist once in `Employee_Master`, tasks once in `Task_Master`, and evaluations once in `Evaluation`.
 
 ---
 
-## About the Creator & More One-Time Purchase Business Decision Tools
+### Why Understanding Weighted Performance Tracking Is Easy — But Applying It Yourself Breaks Down
 
-I build lightweight, automated **Microsoft Excel decision-support templates** and **business analysis dashboards** for managers, founders, and operators who have too many moving operational parts to track in their heads—and want to solve recurring business problems without paying endless monthly software subscriptions or debugging complex formulas.
+In concept, combining task tracking with weighted KPI scoring sounds straightforward. In practice, homemade Excel trackers quickly become fragile because multiple relational and time-sensitive variables must stay synchronized across employees and review cycles:
 
-Every toolkit is engineered around one practical rule:
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Employee-to-Task Relational Links** | Copying employee names, departments, and managers onto every task row causes typos and breaks `SUMIFS` / `AVERAGEIFS` rollups when someone transfers teams. | Stores staff once in `Employee_Master` and uses `XLOOKUP()`, `MAP()`, and `LAMBDA()` to enrich `Task_Master` dynamically by unique Employee ID. |
+| **Two-Layer Weight Validation** | Manual formulas rarely check whether rubric dimension weights or each employee's individual task weights actually sum to $100\%$, silently distorting scores. | Centralizes dimension weights in `Lookup_Settings` (`SUM` check to $100\%$) and validates per-employee task weights across the data model. |
+| **Live Schedule Variance & RAG States** | Hard-coded "On Track / Late" text dropdowns go stale within days unless managers manually check every due date against the calendar. | Uses `LET()`, `MAP()`, and `TODAY()` in `Calculation_Engine` to compute live lifecycle status, overdue days, and Amber/Red RAG alerts automatically. |
+| **Dynamic Row Expansion** | Adding new hires or mid-year objectives requires dragging formulas down, extending chart ranges, and refreshing pivot tables—introducing `#REF!` or missed rows. | Uses modern Excel dynamic arrays (`FILTER()`, `UNIQUE()`, `HSTACK()`, `VSTACK()`) so summaries and reports expand automatically from the source tables. |
+| **Duplicate Reporting & BI Prep** | Building executive slides and Power BI tables separately from raw appraisal sheets creates conflicting numbers across reports. | Generates `Employee_Summary`, `Executive_Dashboard`, `Executive_Report`, and flattened `PowerBI_Data` from one shared `Calculation_Engine`. |
+| **Invalid Data & Spill Conflicts** | Duplicate IDs, missing due dates, or out-of-range progress percentages can corrupt downstream lookups silently. | Applies explicit validation rules for unique IDs, valid Manager IDs, progress bounds ($0\%$–$100\%$), numeric score bounds ($0$–$100$), and required due dates. |
 
-> **"Lock complex business analysis into a simple, fixed Excel workflow so anyone can paste their data and see their next operational decision in under 60 seconds."**
+---
 
-### 🚀 Explore the Full Library of Plug-and-Play Excel Toolkits at Theseus Workshop
-If this **Employee Performance & Annual Work Planning Toolkit** saves you hours of administrative work and software subscription costs, explore our complete collection of one-time purchase business templates, financial calculators, and operational trackers at our official store:
+### Everyday DIY Spreadsheets & Heavy HR SaaS vs. This Workbook
 
-* 🛒 **Visit Our Official Main Store:** [Browse All Ready-to-Use Excel Business Analysis Templates & Management Dashboards at Theseus Workshop (theseusworkshop.com)](https://www.theseusworkshop.com)
-* 📊 **Get This Performance Excel Workbook (.xlsx):** [Download the Full Employee Performance Review & KPI Tracking Excel Template on Theseus Workshop (One-Time Payment • 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)
-* 🖥️ **Use the Free Online Web Tool:** [Launch the Free Interactive Employee Performance Browser Calculator](https://hyvoid.github.io/Employee-Performance-Review/)
+Small and mid-sized teams typically choose between maintaining ad-hoc spreadsheets or adopting subscription HRIS software. Each approach has clear trade-offs:
+
+| Real-World Challenge | Common DIY Sheets / Heavy HR SaaS Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Setup & Ownership** | DIY sheets require building lookup logic and dashboards from scratch; enterprise HR SaaS platforms involve recurring per-seat subscriptions and multi-week onboarding. | Provides a pre-structured, local `.xlsx` workbook you can deploy immediately and reuse across cycles without recurring SaaS seats. |
+| **Linking Daily Work to Appraisals** | DIY appraisal forms are usually filled out once a year in Word/Excel; many SaaS suites separate task execution from HR appraisal modules. | Keeps annual work plans (`Task_Master`), progress/delay monitoring, and formal scoring (`Evaluation`) linked inside one workbook. |
+| **Customizing Scoring Criteria** | DIY sheets hard-code weights into cell formulas; rigid SaaS templates can restrict custom task-level weighting. | Lets managers adjust dimension weights, RAG day thresholds, and per-task weights centrally in `Lookup_Settings` and `Task_Master`. |
+| **Data Privacy & Local Control** | Cloud HR platforms store sensitive personnel records on third-party servers; ad-hoc local sheets often scatter across unversioned email attachments. | Keeps structured personnel, task, and evaluation records offline on your own local drive—while leaving file access control and HR governance under your organization's responsibility. |
+| **Executive & BI Reporting** | Manual copy-pasting into slides is slow and error-prone; SaaS BI connectors often require higher-tier plans. | Outputs `Executive_Dashboard`, print-ready `Executive_Report` scorecards, and a structured `PowerBI_Data` table directly from the operational tables. |
+
+---
+
+## Who Uses It & Supported Scenarios
+
+### Intended Users
+- **First-Time Managers & Team Leads:** Establish a transparent, weighted grading rubric for 1-on-1 reviews and track team deliverables throughout the year.
+- **HR Generalists, HR Managers & People Ops Teams:** Standardize quarterly and annual performance reviews across departments while keeping appraisal records local.
+- **Small Business Owners & Startup Founders:** Run structured KPI tracking and accountability reviews in Excel without committing to recurring per-seat HR SaaS subscriptions.
+- **Operations Managers, PMO & Delivery Leads:** Monitor cross-team task completion rates, overdue RAG alerts, and workload distribution alongside formal staff evaluations.
+- **Business Analysts & HR Reporting Specialists:** Maintain a clean, single-source spreadsheet model that outputs ready-to-connect `PowerBI_Data` tables without manual scrubbing.
+
+### Supported Scenarios
+- **Annual & Quarterly Performance Reviews (QBRs):** Consolidate objective delivery records and multi-dimensional scores for structured appraisal discussions.
+- **Mid-Cycle Execution & Schedule Risk Intervention:** Spot high-weight tasks approaching their planned due dates (Amber RAG) before they turn into missed quarterly targets.
+- **Departmental KPI Benchmarking:** Compare average completion rates, on-time performance, and weighted scores across teams inside `Executive_Dashboard`.
+- **Printable Individual Scorecards & BI Pipelines:** Generate formatted individual summaries (`Executive_Report`) and flat-file datasets (`PowerBI_Data`) from the same records.
+
+### Scope Boundaries & Limitations
+This workbook is designed for **structured annual work planning, task-linked KPI tracking, RAG schedule monitoring, and weighted performance appraisals** in Microsoft Excel. Out of the box, it is **not** intended as:
+- A multi-user web portal with employee self-service logins, role-based access permissions, or automated email reminders.
+- A payroll, compensation banding, attendance/leave tracking, or applicant tracking (ATS) system.
+- A jurisdiction-specific legal HR compliance or formal disciplinary record-keeping system (organizations should review local employment and privacy policies when storing staff evaluations).
 
 ---
 
 ## Technical Details
 
 <details>
-<summary>For Technical Reviewers, Excel Practitioners, and HR Analysts</summary>
+<summary><strong>For technical reviewers, Excel practitioners, and HR analysts</strong></summary>
 
 ### Workbook Architecture
 
-The workbook follows a layered architecture that separates data entry, calculation, validation, and reporting. This minimizes maintenance effort while ensuring every analytical output references the same underlying operational data.
+The workbook uses a five-layer architecture across ten worksheets that separates configuration, operational data entry, calculation logic, management reporting, and BI integration:
 
 ```text
-Lookup_Settings
-        │
-        ▼
-Employee_Master
-        │
-        ▼
-Task_Master
-        │
-        ▼
-Evaluation
-        │
-        ▼
-Calculation_Engine
-        │
- ┌──────┼───────────────┐
- ▼      ▼               ▼
-Employee_Summary
-Executive_Dashboard
-Executive_Report
-        │
-        ▼
-PowerBI_Data
-
+Lookup_Settings (Configuration)
+        |
+        v
+Employee_Master (Staff Records)
+        |
+        v
+Task_Master (Annual Work Plans & Dates)
+        |
+        v
+Evaluation (Dimension Scores)
+        |
+        v
+Calculation_Engine (Status, Delays, RAG, Weighted Scores)
+        |
+        +-----------------------+-----------------------+
+        v                       v                       v
+Employee_Summary       Executive_Dashboard       Executive_Report
+        |
+        v
+PowerBI_Data (Flattened Fact Table)
 ```
 
-### Workbook Layers
-
 | Layer | Worksheets | Primary Responsibility |
-| --- | --- | --- |
-| Configuration | Home, Lookup_Settings | Global parameters, scoring weights, RAG thresholds, lookup dictionaries |
-| Data Input | Employee_Master, Task_Master, Evaluation | Employee master records, annual work plans, evaluation scores |
-| Calculation | Calculation_Engine | Status calculation, delay detection, weighted scoring, aggregation logic |
-| Reporting | Employee_Summary, Executive_Dashboard, Executive_Report | Operational analysis, management dashboards, printable reports |
-| Integration | PowerBI_Data | Flattened fact table for external BI reporting platforms |
+| :--- | :--- | :--- |
+| **Configuration** | `Home`, `Lookup_Settings` | Navigation, global parameters, scoring dimension weights, RAG day thresholds, lookup dictionaries |
+| **Data Input** | `Employee_Master`, `Task_Master`, `Evaluation` | Single-source staff directory, annual work plan tasks/weights/dates, evaluation dimension scores |
+| **Calculation** | `Calculation_Engine` | Lifecycle status logic, `TODAY()` delay detection, RAG classification, two-layer weighted scoring, aggregations |
+| **Reporting** | `Employee_Summary`, `Executive_Dashboard`, `Executive_Report` | Individual performance breakdowns, organization-wide dashboards, printable scorecards |
+| **Integration** | `PowerBI_Data` | Flattened operational fact table structured for Power BI or Tableau ingestion |
 
-The implementation strictly adheres to a **Single Source of Truth** methodology:
+### Browser Trial Architecture vs. Excel Workbook
 
-* Employee information exists once.
-* Task information exists once.
-* Evaluation information exists once.
+The GitHub Pages trial (`https://hyvoid.github.io/Employee-Performance-Review/`) is a client-side browser demonstration showing a representative flow of task entry, RAG status flags, and weighted scoring. It does not replicate the ten-worksheet relational Excel architecture, `Lookup_Settings` governance, `Executive_Report` print layouts, `PowerBI_Data` fact table, or local `.xlsx` multi-cycle file storage.
 
-Every chart, report, and exported dataset dynamically queries these centralized records, eliminating version control nightmares and duplicated manual calculations.
+### Illustrative Example Scenario: Q2 Performance Intervention
 
----
+*The following scenario is an illustrative example demonstrating how the calculation engine surfaces schedule risks mid-year:*
 
-### Three Traps That Catch Even Experienced HR and Operations Managers
+A company with **120 employees** configures its Operations Department evaluation weights in `Lookup_Settings`:
+- **Quality:** $30\%$ | **Timeliness:** $20\%$ | **Accuracy:** $20\%$ | **Completion:** $20\%$ | **Documentation:** $10\%$
+- **Amber (Yellow) RAG Warning Threshold:** 7 days before planned due date
 
-#### Trap 1 — High Performance Scores Hide Poor Execution
+During Q2, one employee manages four weighted objectives in `Task_Master`:
 
-A department finishes the year averaging **91 points**. Management concludes execution quality was excellent. However, nearly one-third of strategic tasks finished after their planned completion dates. Because only final scores were reviewed, delivery reliability was never measured.
-
-| Incorrect Interpretation | Correct Interpretation |
-| --- | --- |
-| High scores mean execution was healthy. | High scores and poor schedule discipline can exist simultaneously. |
-
-*Solution:* The workbook evaluates execution separately through dynamic task status, delay calculations, and configurable RAG indicators. Operational quality measures both **what was delivered** and **how reliably it was delivered**.
-
-#### Trap 2 — Performance Reviews Ignore Task Importance
-
-Two employees each complete ten tasks. Without weighting, both appear equally productive. In reality, Employee A completed critical strategic initiatives, while Employee B completed administrative checklists.
-
-| Incorrect Metric | Correct Metric |
-| --- | --- |
-| Simple count of completed tasks | Weighted contribution toward annual business objectives |
-
-*Solution:* The workbook applies configurable task weighting before calculating annual performance, ensuring evaluations reflect true business impact rather than mere activity volume.
-
-#### Trap 3 — Executive Reports Become Independent Spreadsheets
-
-Organizations often rebuild reports every review period. The presentation spreadsheet gradually diverges from the raw HR data. Eventually, different department reports show conflicting numbers.
-
-| Manual Reporting | Automated Reporting |
-| --- | --- |
-| Duplicate calculations & multiple versions | Single operational dataset & shared calculation engine |
-
-*Solution:* Executive reports in this toolkit are generated directly from operational tables via arrays, completely eliminating the need for manual copy-pasting.
-
----
-
-### Example Scenario: The Q2 Performance Intervention
-
-A company with **120 employees** launches its annual work planning process. The Operations Department configures the global KPI settings:
-
-* **Quality:** 30% | **Timeliness:** 20% | **Accuracy:** 20% | **Completion:** 20% | **Documentation:** 10%
-* **Yellow RAG warning threshold:** 7 days
-
-During Q2, one employee manages four objectives:
-
-| Task | Weight | Progress | Planned Due Date | Actual Finish |
-| --- | --- | --- | --- | --- |
+| Task | Task Weight | Progress | Planned Due Date | Actual Finish |
+| :--- | :---: | :---: | :---: | :---: |
 | Customer Implementation | 35% | 100% | May 15 | May 13 |
 | Internal Process Redesign | 30% | 82% | June 30 | — |
 | Training Program | 20% | 100% | April 20 | April 28 |
 | Documentation Improvement | 15% | 95% | July 5 | — |
 
-The calculation engine instantly performs:
+Based on these entries, `Calculation_Engine` computes task lifecycle status, delay days (e.g., 8 days late on *Training Program*), dynamic RAG flags, weighted performance aggregation, department rollups, and `PowerBI_Data` updates. Even though overall progress appears strong, the dashboard flags that a high-weight objective (*Internal Process Redesign*, $30\%$ weight) has entered the Amber warning window—allowing the manager to reallocate support in Q2 rather than discovering a missed deliverable during December reviews.
 
-* Task lifecycle determination & Delay day calculation
-* Dynamic RAG classification & Weighted performance aggregation
-* Department summary updates & Power BI export synchronization
+### Formula Reference
 
-Although overall completion looks high, the dashboard automatically highlights that a high-weight strategic project (Internal Process Redesign) is approaching its deadline and has tripped the yellow RAG warning. Instead of waiting until the December review meeting, management can intervene *now* to reallocate resources. **Performance discussions become evidence-based, proactive, and continuously relevant.**
+- **`Lookup_Settings`:** Centralizes business rules and validates that evaluation dimension weights sum to $100\%$ (e.g., `=SUM(C2:C6)`).
+- **`Employee_Master` & `Task_Master`:** Enriches task rows using `XLOOKUP()`, `MAP()`, and `LAMBDA()` to pull department and manager relationships dynamically from unique Employee IDs.
+- **`Evaluation`:** Computes weighted dimension scores dynamically against `Lookup_Settings` arrays.
+- **`Calculation_Engine`:** Uses `LET()`, `MAP()`, `TODAY()`, `FILTER()`, and `XLOOKUP()` to derive task lifecycle status, schedule variance / overdue days, RAG status, and weighted rollups.
+- **Reporting & `PowerBI_Data`:** Uses `FILTER()`, `UNIQUE()`, `HSTACK()`, `VSTACK()`, and `AVERAGEIFS()` to build dynamic summaries and flattened BI datasets.
 
----
+### Input Validation Rules
 
-### Formula Reference & Validation
+| Field | Validation Rule | Error / System Behavior |
+| :--- | :--- | :--- |
+| **Employee ID / Task ID** | Must be unique | Duplicate IDs invalidate downstream lookups and reporting |
+| **Manager ID** | Must exist in `Employee_Master` | Triggers an `Unknown manager` warning |
+| **Task Weight** | Should total $100\%$ per employee | Triggers a global validation warning |
+| **Progress** | Allowed range: $0\%$–$100\%$ | Out-of-range values block lifecycle status calculations |
+| **Performance Scores** | Numeric ($0$–$100$) | Non-numeric entries return `#VALUE!` |
+| **Planned Due Date** | Required for all tasks | Delay day and RAG calculations cannot execute without a due date |
 
-**Lookup_Settings:** Centralizes business rules so logic never depends on hard-coded values (e.g., `=SUM(C2:C6)` to validate that dimension weights equal 100%).
+### Software Compatibility Note
 
-**Employee_Master & Task_Master:** Enriches task records using `XLOOKUP()`, `MAP()`, and `LAMBDA()` to auto-populate department and manager relationships without duplication.
-
-**Evaluation:** Calculates weighted scores dynamically based on the Lookup_Settings arrays.
-
-**Calculation_Engine:** The core analytical hub utilizing `LET()`, `MAP()`, `TODAY()`, `FILTER()`, and `XLOOKUP()` to determine lifecycle status, delays, and aggregations.
-
-**Reporting & Power BI:** Generates outputs using modern dynamic arrays like `FILTER()`, `UNIQUE()`, `HSTACK()`, `VSTACK()`, and `AVERAGEIFS()`.
-
-| Field | Rule | Error Behavior |
-| --- | --- | --- |
-| Employee ID / Task ID | Must be unique | Duplicate references invalidate downstream lookups and reporting |
-| Manager ID | Must exist in Employee_Master | Triggers 'Unknown manager' warning |
-| Task Weight | Should total 100% per employee | Triggers global validation warning |
-| Progress | Allowed range: 0–100% | Invalid values block lifecycle status calculations |
-| Performance Scores | Numeric (0–100) | Non-numeric entries return `#VALUE!` |
-| Planned Due Date | Required for all tasks | RAG and delay math cannot execute without it |
-
-Built-in safeguards automatically prevent dynamic array spill conflicts, missing lookup relationships, and accidental overwrites of calculation regions.
+Because this workbook relies on modern Excel dynamic array, lambda, and array-shaping functions (`XLOOKUP()`, `LET()`, `MAP()`, `LAMBDA()`, `FILTER()`, `UNIQUE()`, `HSTACK()`, `VSTACK()`), **Microsoft 365** or **Excel 2024** (or Excel for the Web) is required for full automated functionality. Earlier perpetual Excel versions that do not support `LAMBDA` / `HSTACK` / `VSTACK` are not compatible.
 
 </details>
 
 ---
 
+## Questions, Feedback & Ongoing Product Updates
 
-  
----
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-## Explore More Operational Templates
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** Use the **Report a bug** issue form under this repository's **Issues** tab (include your workbook version, Excel version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-If you build operational processes in Excel, these decision-support toolkits may also accelerate your workflow:
-
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Is the organization burning through annual workforce capacity faster than planned and which departments need intervention before overtime costs spiral? — Consolidate payroll spending annual contracted hours overtime ratios and workforce utilization into one cross-department capacity planning framework.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
-
-More decision-support templates are available through the GitHub profile and product library.
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, employee names, personnel IDs, appraisal narratives, manager comments, compensation figures, disciplinary records, health or absence data, or identifiable performance scores in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use fictional employee IDs and synthetic data whenever uncertain.*
 
 ---
 
-## Questions, Feedback & Product Updates
+## About Theseus Workshop
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-## Privacy & Data Handling Notice
+- **Get this tool:** [Employee Performance Review & Annual Work Planning Excel Workbook](https://www.theseusworkshop.com/l/oqwcut?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=employee-performance-dashboard)
+- **Browse all toolkits:** [Theseus Workshop](https://www.theseusworkshop.com)
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+### Companion Tools
 
-Do not publish employee names, personnel IDs, appraisal narratives, manager comments, compensation, disciplinary information, health or absence records, or identifiable performance scores. Use fictional employee IDs and synthetic evaluations.
+If you are managing team capacity, project execution, and workforce planning alongside employee performance reviews, these adjacent tools cover related workflows:
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Consolidates payroll spending, annual contracted hours, overtime ratios, and workforce utilization into one cross-department capacity planning framework.
+- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Tracks project labor hours, cost allocation, and profitability across active project portfolios to spot time and margin drift.
+- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecasts team and crew demand across shifting project timelines to identify staffing gaps over a 12-month horizon.
+- **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Connects production plans and labor data to evaluate capacity utilization, labor cost allocation, and staffing decisions.
+
+---
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
+The files in this repository are licensed under the **Apache License 2.0**.
 
-You are free to use, modify, and distribute this project in accordance with the terms of the Apache License 2.0. Any redistributed versions should retain the original license and attribution notices. See the `LICENSE` file for the complete license text.
+You are free to use, modify, and distribute repository materials covered by this license in accordance with the terms of the Apache License 2.0. Any redistributed versions should retain the original license and attribution notices. See the `LICENSE` file for the complete license text. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your work planning and performance reviews clearer, smoother, and more rewarding.
