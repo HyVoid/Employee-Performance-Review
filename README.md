@@ -272,7 +272,7 @@ Theseus Workshop turns established business and operational logic into practical
 If you are managing team capacity, project execution, and workforce planning alongside employee performance reviews, these adjacent tools cover related workflows:
 
 - **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — Consolidates payroll spending, annual contracted hours, overtime ratios, and workforce utilization into one cross-department capacity planning framework.
-- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Tracks project labor hours, cost allocation, and profitability across active project portfolios to spot time and margin drift.
+- **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Tracks project labor hours, cost allocation, and profitability across active project portfolios to spot time and margin drift.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecasts team and crew demand across shifting project timelines to identify staffing gaps over a 12-month horizon.
 - **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Connects production plans and labor data to evaluate capacity utilization, labor cost allocation, and staffing decisions.
 
