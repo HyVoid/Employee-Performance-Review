@@ -251,7 +251,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** Use the **Report a bug** issue form under this repository's **Issues** tab (include your workbook version, Excel version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
+- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/Employee-Performance-Review/issues/new?template=bug-report.yml) under this repository's **Issues** tab (include your workbook version, Excel version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, employee names, personnel IDs, appraisal narratives, manager comments, compensation figures, disciplinary records, health or absence data, or identifiable performance scores in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use fictional employee IDs and synthetic data whenever uncertain.*
